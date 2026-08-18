@@ -2,7 +2,7 @@
   <Package
       Name="Reel Description Extractor"
       Manufacturer="Mark Saleh"
-      Version="2.0.0.0"
+      Version="2.1.1.0"
       UpgradeCode="{E2BCDF90-0140-4F2A-A918-7EE67BCF4DE9}">
 
     <MajorUpgrade
