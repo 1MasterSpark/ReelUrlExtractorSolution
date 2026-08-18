@@ -4,9 +4,19 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
+  <Project Path="ReelDescriptionExtractor/ReelDescriptionExtractor.vcxproj" Id="f491ef74-181a-43f3-8d66-888ec627d00a">
+    <Platform Solution="*|ARM64" Project="x64" />
+  </Project>
+  <Project Path="ReelHttp/ReelHttp.vcxproj" Id="409e4482-a945-4074-b62f-61ea4f5c2609">
+    <Platform Solution="*|ARM64" Project="x64" />
+  </Project>
+  <Project Path="ReelMetadata/ReelMetadata.vcxproj" Id="b71d5c5f-253b-4711-8bbb-23f3bf9b61d4">
+    <Platform Solution="*|ARM64" Project="x64" />
+  </Project>
   <Project Path="ReelUrlExtractor/ReelUrlExtractor.vcxproj" Id="58e24651-9f93-4800-947a-b7f9ebf062b9">
     <BuildType Solution="Debug|x64" Project="Release" />
     <Platform Solution="*|ARM64" Project="x64" />
+    <Build Solution="Release|x64" Project="false" />
   </Project>
   <Project Path="ReelUrlExtractorSetup/ReelUrlExtractorSetup.wixproj" Type="b7dd6f7e-def8-4e67-b5b7-07ef123db6f0" />
 </Solution>

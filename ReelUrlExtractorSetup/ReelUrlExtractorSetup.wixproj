@@ -1,8 +1,10 @@
 ﻿<Project Sdk="WixToolset.Sdk/7.0.0">
-  <ItemGroup>
-    <ProjectReference Include="..\ReelUrlExtractor\ReelUrlExtractor.vcxproj" />
-  </ItemGroup>
   <PropertyGroup>
     <AcceptEula>wix7</AcceptEula>
   </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ReelDescriptionExtractor\ReelDescriptionExtractor.vcxproj" />
+    <ProjectReference Include="..\ReelHttp\ReelHttp.vcxproj" />
+    <ProjectReference Include="..\ReelMetadata\ReelMetadata.vcxproj" />
+  </ItemGroup>
 </Project>

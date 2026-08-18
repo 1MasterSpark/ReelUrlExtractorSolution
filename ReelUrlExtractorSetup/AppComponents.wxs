@@ -1,9 +1,28 @@
 <Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
 	<Fragment>
 		<ComponentGroup Id="AppComponents" Directory="INSTALLFOLDER">
-			<Component>
-				<File Source="ReelUrlExtractor.exe" />
+
+			<Component Id="MainExecutableComponent">
+				<File
+					Id="MainExecutableFile"
+					Source="ReelDescriptionExtractor.exe"
+					KeyPath="yes" />
 			</Component>
+
+			<Component Id="HttpDllComponent">
+				<File
+					Id="HttpDllFile"
+					Source="ReelHttp.dll"
+					KeyPath="yes" />
+			</Component>
+
+			<Component Id="MetadataDllComponent">
+				<File
+					Id="MetadataDllFile"
+					Source="ReelMetadata.dll"
+					KeyPath="yes" />
+			</Component>
+
 		</ComponentGroup>
 	</Fragment>
 </Wix>

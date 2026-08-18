@@ -1,12 +1,12 @@
 ﻿<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
   <Package
-      Name="Reel URL Extractor"
+      Name="Reel Description Extractor"
       Manufacturer="Mark Saleh"
-      Version="1.0.0.0"
+      Version="2.0.0.0"
       UpgradeCode="{E2BCDF90-0140-4F2A-A918-7EE67BCF4DE9}">
 
     <MajorUpgrade
-        DowngradeErrorMessage="A newer version of Reel URL Extractor is already installed." />
+        DowngradeErrorMessage="A newer version of Reel Description Extractor is already installed." />
 
     <Feature Id="Main">
       <ComponentGroupRef Id="AppComponents" />
