@@ -7,6 +7,6 @@ This app exists to solve a problem I had a few days ago: Instagram has no way to
 This is a console app (as making a GUI isn't in the assignment's requirements lol). It takes two parameters: the JSON file with your liked comments history (which you can request from Instagram), and the output filename. Below is an example usage:
 
 ```
-C:\Program Files\ReelDescriptionExtractor\ReelDescriptionExtractor.exe liked_comments.json output.txt
+& 'C:\Program Files\ReelDescriptionExtractor\ReelDescriptionExtractor.exe' liked_comments.json output.txt
 ```
 Simply open a terminal window wherever your liked_comments.json file is and paste the command above, and it should work.
